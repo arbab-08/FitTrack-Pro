@@ -1,10 +1,12 @@
 # FitTrack-Pro
 
+**Version v2.1.2**
+
 FitTrack Pro is a gym and fitness member management app by Arbab Zameer.
 
 ## Download
 
-Get FitTrack Pro here: https://fittrack-pro-usx.pages.dev/
+Get FitTrack Pro v2.1.2 here: https://fittrack-pro-usx.pages.dev/
 
 ## Features
 
